@@ -56,13 +56,13 @@
       "settings": {
         "vnext": [
           {
-            "address": "95.129.236.149",
+            "address": "91.215.43.114",
             "port": 443,
             "users": [
               {
                 "encryption": "none",
                 "flow": "",
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337"
+                "id": "fe46a700-2331-4940-9b05-21c9d5ae87b1"
               }
             ]
           }
@@ -73,23 +73,23 @@
         "security": "tls",
         "tlsSettings": {
           "allowInsecure": false,
-          "serverName": "d.nehtar.ru"
+          "serverName": "uplink.session.stream-stars.org"
         }
       },
-      "tag": "node-001 🇳🇱 The Netherlands | 🌐 [*CIDR]"
+      "tag": "node-001 🇩🇪 Germany [*CIDR]"
     },
     {
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "95.129.236.149",
+            "address": "91.215.43.114",
             "port": 443,
             "users": [
               {
                 "encryption": "none",
                 "flow": "",
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337"
+                "id": "fe46a700-2331-4940-9b05-21c9d5ae87b1"
               }
             ]
           }
@@ -100,10 +100,10 @@
         "security": "tls",
         "tlsSettings": {
           "allowInsecure": false,
-          "serverName": "d.nehtar.ru"
+          "serverName": "uplink.session.stream-stars.org"
         }
       },
-      "tag": "node-002 🇳🇱 The Netherlands | 🌐 [*CIDR]"
+      "tag": "node-002 🇩🇪 Germany | [*CIDR]"
     },
     {
       "protocol": "vless",
@@ -187,6 +187,87 @@
       "tag": "node-005 🇳🇱 The Netherlands | 🌐 [*CIDR]"
     },
     {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.129.236.149",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "",
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "d.nehtar.ru"
+        }
+      },
+      "tag": "node-006 🇳🇱 The Netherlands | 🌐 [*CIDR]"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.129.236.149",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "",
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "d.nehtar.ru"
+        }
+      },
+      "tag": "node-007 🇳🇱 The Netherlands | 🌐 [*CIDR]"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.129.236.149",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "",
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "d.nehtar.ru"
+        }
+      },
+      "tag": "node-008 🇳🇱 The Netherlands | 🌐 [*CIDR]"
+    },
+    {
       "protocol": "freedom",
       "tag": "direct"
     },
@@ -195,11 +276,11 @@
       "tag": "block"
     }
   ],
-  "remarks": "⚡⚡ПУК⚡⚡СРЕНЬК⚡⚡ (5 узлов)",
+  "remarks": "⚡⚡ПУК⚡⚡СРЕНЬК⚡⚡ (8 узлов)",
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "node-001 🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "fallbackTag": "node-001 🇩🇪 Germany [*CIDR]",
         "selector": [
           "node-"
         ],
