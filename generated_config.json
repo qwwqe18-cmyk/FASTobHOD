@@ -56,60 +56,87 @@
       "settings": {
         "vnext": [
           {
-            "address": "web.belka.tv",
-            "port": 20360,
+            "address": "bug.ladybug.su",
+            "port": 80,
             "users": [
               {
                 "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "490fcb18-cefb-460e-845b-6806c043a527"
+                "flow": "",
+                "id": "06e1172f-2bf8-4cb6-8a4e-7f690c2d2fc7"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo",
-          "serverName": "web.belka.tv",
-          "shortId": "26e2b503fada0e3a",
-          "spiderX": "/"
+        "grpcSettings": {
+          "serviceName": "grpc"
         },
-        "security": "reality"
+        "network": "grpc",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "cdn.juk.su"
+        }
       },
-      "tag": "node-001 🇺🇸 United States [*CIDR]"
+      "tag": "node-001 🇸🇪 Sweden | [*CIDR]"
     },
     {
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "web.belka.tv",
-            "port": 20360,
+            "address": "bug.ladybug.su",
+            "port": 80,
             "users": [
               {
                 "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "490fcb18-cefb-460e-845b-6806c043a527"
+                "flow": "",
+                "id": "06e1172f-2bf8-4cb6-8a4e-7f690c2d2fc7"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "ios",
-          "publicKey": "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo",
-          "serverName": "web.belka.tv",
-          "shortId": "26e2b503fada0e3a",
-          "spiderX": "/"
+        "grpcSettings": {
+          "serviceName": "grpc"
         },
-        "security": "reality"
+        "network": "grpc",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "cdn.juk.su"
+        }
       },
-      "tag": "node-002 🇺🇸 United States [*CIDR]"
+      "tag": "node-002 🇸🇪 Sweden | [*CIDR]"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "cedar74.tidecanvas.top",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "",
+                "id": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "cedar74.tidecanvas.top"
+        }
+      },
+      "tag": "node-003 🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK"
     },
     {
       "protocol": "freedom",
@@ -120,11 +147,11 @@
       "tag": "block"
     }
   ],
-  "remarks": "⚡⚡ПУК⚡⚡СРЕНЬК⚡⚡ (2 узлов)",
+  "remarks": "⚡⚡ПУК⚡⚡СРЕНЬК⚡⚡ (3 узлов)",
   "routing": {
     "balancers": [
       {
-        "fallbackTag": "node-001 🇺🇸 United States [*CIDR]",
+        "fallbackTag": "node-001 🇸🇪 Sweden | [*CIDR]",
         "selector": [
           "node-"
         ],
